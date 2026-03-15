@@ -1,5 +1,3 @@
-// lib/providers/feed_provider.dart
-
 import 'package:flutter/foundation.dart';
 import 'package:instagram_clone/models/post.dart';
 import 'package:instagram_clone/services/post_repository.dart';

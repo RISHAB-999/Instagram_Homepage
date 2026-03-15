@@ -1,9 +1,7 @@
-// lib/utils/theme.dart
-
 import 'package:flutter/material.dart';
 
 class AppTheme {
-  // ── Colours ────────────────────────────────────────────────────────────────
+  // ── Colours 
   static const Color white       = Color(0xFFFFFFFF);
   static const Color black       = Color(0xFF000000);
   static const Color igBlue      = Color(0xFF0095F6);
@@ -19,7 +17,7 @@ class AppTheme {
     end: Alignment.bottomLeft,
   );
 
-  // ── Text styles ────────────────────────────────────────────────────────────
+  // ── Text styles
   static const TextStyle username = TextStyle(
     fontSize: 13.5,
     fontWeight: FontWeight.w700,
@@ -44,7 +42,7 @@ class AppTheme {
     color: black,
   );
 
-  // ── ThemeData ──────────────────────────────────────────────────────────────
+  // ── ThemeData 
   static ThemeData get light => ThemeData(
         useMaterial3: true,
         brightness: Brightness.light,

@@ -1,5 +1,3 @@
-// lib/services/post_repository.dart
-
 import 'package:instagram_clone/models/post.dart';
 
 class PostRepository {
